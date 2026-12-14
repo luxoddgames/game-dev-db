@@ -77,15 +77,18 @@
     },
     {
       "id": "one-more-run-v",
-      "title": { "ru": "One More Run V", "en": "One More Run V" },
+      "title": {
+        "ru": "One More Run V: Vulgar Mode",
+        "en": "One More Run V: Vulgar Mode"
+      },
       "organizer": "Luxodd Games",
       "url": "https://itch.io/jam/luxodd-jam-chapter-v",
       "startsAt": "2027-02-06T01:00:00Z",
       "endsAt": "2027-02-13T01:00:00Z",
       "verifiedAt": "2026-12-14",
       "description": {
-        "ru": "Сделайте короткую аркадную игру для посетителей бара на тему «Vulgar Mode». Luxodd договорилась с двумя барами о тестировании игр на аркадных автоматах.",
-        "en": "Make a short arcade game for a bar crowd on the theme “Vulgar Mode.” Luxodd has lined up two bars for cabinet playtests."
+        "ru": "Сделайте короткую аркадную игру для посетителей бара. В игры финалистов можно будет бесплатно сыграть на автоматах в двух барах. По итогам тестирования победят три игры с наибольшим общим числом сыгранных партий.",
+        "en": "Make a short arcade game for a bar crowd. Finalists go on free play at two bar arcades. After both playtests, the three games with the most plays across the two bars win."
       },
       "requirements": {
         "ru": "Участвуйте самостоятельно или в команде. Опубликуйте на itch.io бесплатную браузерную версию и укажите кнопки для старта, игры и новой попытки. Подойдёт обычный геймпад. Если в игре есть выраженная взрослая тематика, отметьте это на её странице.",
